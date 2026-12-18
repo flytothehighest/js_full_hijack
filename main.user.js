@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         Canvas 2D Hijacker
+// @name         Function Hijacker
 // @namespace    http://tampermonkey.net/
 // @version      2026-11-15
 // @description  try to take over the world!
